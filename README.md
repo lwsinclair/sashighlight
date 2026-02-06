@@ -14,4 +14,9 @@ Main features include:
   
 The package is designed to separate highlighting logic from plotting logic, allowing users to apply consistent visual highlight across multiple plots with minimal code duplication.  
 
-
+## `%fig_setup()` macro <a name="figsetup-macro-7"></a> ######
+### Purpose:
+    Basic settings for the figure display. 
+### Note:
+- From color 0 to color 9 were based on the seaborn color palette.
+- This macro must be executed first to initialize the font and color settings for the figure.
