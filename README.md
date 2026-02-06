@@ -52,7 +52,6 @@ Users can customize the line patterns, colors, and other settings if needed.
   %highlight_refline(
   x_refval = 100, 
   y_refval = 120);
-  );
 ~~~
 
 ## `%highlight_spaghetti()` macro <a name="highlightspaghetti-macro-13"></a> ######
