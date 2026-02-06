@@ -14,6 +14,29 @@ Main features include:
   
 The package is designed to separate highlighting logic from plotting logic, allowing users to apply consistent visual highlight across multiple plots with minimal code duplication.  
 
+~~~sas
+%fig_setup;
+%highlight_spaghetti(Dataset =mylib1.dummy_testdata01, 
+                                            Highlight_Cond = %str(USUBJID = 10001), 
+                                            Subject_var = USUBJID, 
+                                            Value_var = AVAL, 
+                                            Time_var = ADY, 
+                                            Xaxis_labelnm = %str(Days), 
+                                            Yaxis_labelnm = %str(Parameter (Unit)), 
+                                            Xmin = 0, 
+                                            Xmax = 140, 
+                                            Xinc = 7, 
+                                            Ymin = 175, 
+                                            Ymax = 225, 
+                                            Yinc = 25, 
+                                            Outdir =  %str(\\...), 
+                                            Fignm = Spaghetti, 
+                                            Figfmt= PDF
+                                            );
+~~~
+<img width="1091" height="672" alt="image" src="https://github.com/user-attachments/assets/2c1fe6d7-0189-4abb-8191-c9107de8d3d1" />
+
+
 ## `%fig_setup()` macro <a name="figsetup-macro-7"></a> ######
 ### Purpose:
     Basic settings for the figure display. 
