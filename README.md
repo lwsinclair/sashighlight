@@ -49,7 +49,7 @@ Users can customize the line patterns, colors, and other settings if needed.
 ~~~
 ### Example usage:   
 ~~~sas
-  %macro highlight_refline(
+  %highlight_refline(
   x_refval = 100, 
   y_refval = 120);
   );
