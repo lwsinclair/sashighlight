@@ -54,3 +54,49 @@ Users can customize the line patterns, colors, and other settings if needed.
   y_refval = 120);
   );
 ~~~
+
+## `%highlight_spaghetti()` macro <a name="highlightspaghetti-macro-13"></a> ######
+### Purpose:  
+    This macro highlights only the plots in the spaghetti plot that meet specific conditions.   
+### Parameters:  
+~~~text
+ - 'Dataset = Input dataset name (e.g. ADLB)  
+ - 'Highlight_Cond = Set conditions to identify data to be highlighted. (e.g. %str(USUBJID = 10001), %str(TRTAN = 1))
+~~~
+In addition to specifying subject numbers, it is also possible to specify summary statistics(mean, std, min, max, and quartiles(min, median, max)) for evaluation items to be set on the Y-axis. (e.g. %str(min > 100 and max < 200))  
+~~~text
+ - 'Subject_var = Set the variable representing the Sunject ID. (e.g. SUBJID)
+ - 'Value_var = Set the value to display on the Y-axis. (e.g. AVAL)
+ - 'Time_var = Set the value to display on the X-axis. (e.g. ADY)
+ - 'Xaxis_labelnm = X-axis label name (e.g. %str(Days))
+ - 'Yaxis_labelnm = Y-axis label name (e.g. %str(Hemoglobin (g/dL)))
+ - 'Xmin = Set the minimum value for the X-axis (e.g. 0)
+ - 'Xmax = Set the maximum value for the X-axis (e.g. 200)
+ - 'Xinc = Set the increment value for the X-axis (e.g. 50)
+ - 'Ymin = Set the minimum value for the Y-axis (e.g. -100)
+ - 'Ymax = Set the maximum value for the Y-axis (e.g. 100)
+ - 'Yinc = Set the increment value for the Y-axis (e.g. 100)
+ - 'Outdir = Figure file output directory
+ - 'Fignm = Figure name (e.g. dummy01)
+ - 'FIgfmt = Figure format (e.g. PNG)
+~~~
+### Example usage:    
+~~~sas
+%highlight_spaghetti(Dataset =dummy_testdata01, 
+                                            Highlight_Cond = %str(USUBJID = 10001), 
+                                            Subject_var = USUBJID, 
+                                            Value_var = AVAL, 
+                                            Time_var = ADY, 
+                                            Xaxis_labelnm = %str(Days), 
+                                            Yaxis_labelnm = %str(Parameter (Unit)), 
+                                            Xmin = 0, 
+                                            Xmax = 140, 
+                                            Xinc = 7, 
+                                            Ymin = 175, 
+                                            Ymax = 225, 
+                                            Yinc = 25, 
+                                            Outdir = %str(\\...), 
+                                            Fignm = Spaghetti, 
+                                            Figfmt= PNG
+                                            );
+~~~
