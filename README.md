@@ -146,3 +146,103 @@ In addition to specifying subject numbers, it is also possible to specify summar
                                             Figfmt= PDF
                                             );
 ~~~
+
+## `%highlight_scatter_by_individual()` macro <a name="highlightscatterbyindividual-macro-11"></a> ######
+### Purpose:  
+    This macro highlights only the plots in the scatter plot that meet specific conditions.  
+### Parameters:  
+~~~text
+ - 'Dataset = Input dataset name (e.g. ADLB)
+ - 'Highlight_Cond = Set conditions to identify data to be highlighted. (e.g. %str(XVAL > 100 and YVAL > 100))
+ - 'Subject_var = Set the variable representing the Sunject ID. (e.g. SUBJID)
+ - 'Xaxis_Value_var = Set the value to display on the X-axis. (e.g. XVAL)
+ - 'Yaxis_Value_var = Set the value to display on the Y-axis. (e.g. YVAL)
+ - 'Xaxis_labelnm = X-axis label name (e.g. %str(Assessment 1))
+ - 'Yaxis_labelnm = Y-axis label name (e.g. %str(Assessment 2))
+ - 'Xmin = Set the minimum value for the X-axis (e.g. 0)
+ - 'Xmax = Set the maximum value for the X-axis (e.g. 200)
+ - 'Xinc = Set the increment value for the X-axis (e.g. 50)
+ - 'Ymin = Set the minimum value for the Y-axis (e.g. -100)
+ - 'Ymax = Set the maximum value for the Y-axis (e.g. 100)
+ - 'Yinc = Set the increment value for the Y-axis (e.g. 100)
+ - 'X_ref = Set the reference line value for the X-axis (e.g. 100)
+ - 'Y_ref = Set the reference line value for the Y-axis (e.g. 100)
+ - 'Fig_title = Figure title (e.g. %str(Parameter (Unit)))
+ - 'Outdir = Figure file output directory
+ - 'Fignm = Figure name (e.g. dummy01)
+ - 'FIgfmt = Figure format (e.g. PNG, PDF)
+~~~
+### Example usage:   
+~~~sas
+%highlight_scatter_by_individual(Dataset = dummy_TestData03,  
+                                      Highlight_Cond = %str(XVAL > 200 and YVAL > 200),
+                                      Subject_var = USUBJID, 
+                                      Xaxis_Value_var = XVAL, 
+                                      Yaxis_Value_var = YVAL, 
+                                      Xaxis_labelnm = %str(Assessment 1), 
+                                      Yaxis_labelnm = %str(Assessment 2),
+                                      Xmin = 0,
+                                      Xmax = 300,
+                                      Xinc = 100,
+                                      Ymin = 0,
+                                      Ymax = 300,
+                                      Yinc = 100,
+                                      X_ref = 200, 
+                                      Y_ref = 200,
+                                      Outdir = %str(\\...),  
+                                      Fig_title = %str(Parameter (Unit)), 
+                                      Fignm = dummy03, 
+                                      Figfmt= PDF
+                                      );
+~~~
+
+## `%highlight_scatter_by_group()` macro <a name="highlightscatterbygroup-macro-10"></a> ######
+### Purpose:
+    This macro highlights only the plots by group in the scatter plot that meet specific conditions.　　
+### Parameters:  　　
+~~~text
+ - 'Dataset = Input dataset name (e.g. ADLB)
+ - 'Highlight_Cond = Set conditions to identify data to be highlighted. (e.g. %str(XVAL > 100 and YVAL > 100))
+ - 'Group_var = Set the group variable. (e.g. TRTAN)
+ - 'Subject_var = Set the variable representing the Sunject ID. (e.g. SUBJID)
+ - 'Xaxis_Value_var = Set the value to display on the X-axis. (e.g. XVAL)
+ - 'Yaxis_Value_var = Set the value to display on the Y-axis. (e.g. YVAL)
+ - 'Xaxis_labelnm = X-axis label name (e.g. %str(Assessment 1))
+ - 'Yaxis_labelnm = Y-axis label name (e.g. %str(Assessment 2))
+ - 'Xmin = Set the minimum value for the X-axis (e.g. 0)
+ - 'Xmax = Set the maximum value for the X-axis (e.g. 200)
+ - 'Xinc = Set the increment value for the X-axis (e.g. 50)
+ - 'Ymin = Set the minimum value for the Y-axis (e.g. -100)
+ - 'Ymax = Set the maximum value for the Y-axis (e.g. 100)
+ - 'Yinc = Set the increment value for the Y-axis (e.g. 100)
+ - 'X_ref = Set the reference line value for the X-axis (e.g. 100)
+ - 'Y_ref = Set the reference line value for the Y-axis (e.g. 100)
+ - 'Fig_title = Figure title (e.g. %str(Parameter (Unit)))
+ - 'Outdir = Figure file output directory
+ - 'Fignm = Figure name (e.g. dummy01)
+ - 'FIgfmt = Figure format (e.g. PNG, PDF)
+~~~
+### Example usage:   
+~~~sas
+%highlight_scatter_by_group(Dataset = dummy_TestData04,  
+                                      Highlight_Cond = %str(XVAL > 200 and YVAL > 200),
+                                      Group_var = TRTAN, 
+                                      Subject_var = USUBJID, 
+                                      Xaxis_Value_var = XVAL, 
+                                      Yaxis_Value_var = YVAL, 
+                                      Xaxis_labelnm = %str(Assessment 1), 
+                                      Yaxis_labelnm = %str(Assessment 2),
+                                      Xmin = 0,
+                                      Xmax = 300,
+                                      Xinc = 100,
+                                      Ymin = 0,
+                                      Ymax = 300,
+                                      Yinc = 100,
+                                      X_ref = 200, 
+                                      Y_ref = 200,
+                                      Outdir = %, 
+                                      Fig_title = %str(Parameter (Unit)), 
+                                      Fignm = dummy04, 
+                                      Figfmt= PDF
+                                      );
+~~~
