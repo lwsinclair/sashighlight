@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_fig_setup",
+  "source_file": "sashighlight/06_macro/fig_setup.sas",
+  "source_blob_sha": "49e114a05f753f98fd3c215620f550769e1d762b",
+  "source_commit": "8adb40f0c90bcfa900396ba9197a9da1a1de0d32",
+  "tier": "real_data",
+  "notes": "Defines %fig_setup verbatim, invokes it, prints the resolved seaborn palette macro vars (color0/color9/color_allset)."
+}

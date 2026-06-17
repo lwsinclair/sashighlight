@@ -1,0 +1,14 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA fig_check
+
+
+NOTE: Wrote fig_check (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=fig_check
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables

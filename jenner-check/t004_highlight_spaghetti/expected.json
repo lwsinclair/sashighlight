@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-17T14:33:04.426346+00:00",
+  "_captured_run_id": "r_019ed5feb33d7951ac9c75b2541f6509",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "STATGRAPH template 'spaghetti_plot' has been stored.",
+    "NOTE: PROC SGRENDER output written to: ./ods_output/Spaghetti.png"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_highlight_spaghetti",
+  "source_file": "sashighlight/06_macro/highlight_spaghetti.sas",
+  "source_blob_sha": "2e7e933bf2bc803bdb5278565f1b0ebc0fd6ae8e",
+  "source_commit": "8adb40f0c90bcfa900396ba9197a9da1a1de0d32",
+  "tier": "real_data",
+  "notes": "%highlight_spaghetti verbatim (PROC SUMMARY/autoname + MERGE-by-subject highlight flagging + PROC TEMPLATE statgraph + PROC SGRENDER). fig_setup + Dummy_TestData01 generator in autoexec. Only edit: Outdir UNC path -> ./."
+}

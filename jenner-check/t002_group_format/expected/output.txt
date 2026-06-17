@@ -1,0 +1,15 @@
+
+      TRTAN
+-----------
+    Placebo
+Drug X 20mg
+Drug X 40mg
+
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+TRTAN    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+0                1     33.33            1        33.33
+1                1     33.33            2        66.67
+2                1     33.33            3       100.00

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_dummy_testdata",
+  "source_file": "sashighlight/04_data/mylib1.dummy_testdata03.sas",
+  "source_blob_sha": "(scatter generator; see source_file)",
+  "source_commit": "8adb40f0c90bcfa900396ba9197a9da1a1de0d32",
+  "tier": "real_data",
+  "notes": "Their scatter test-data generator (call streaminit(100); XVAL~N(140,35), YVAL~N(200,40); 100 subjects) into WORK; PROC MEANS verifies the deterministic draw. Substitution: WORK target instead of mylib1 libref."
+}

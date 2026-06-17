@@ -1,0 +1,7 @@
+
+        name                                                                                      value
+------------  -----------------------------------------------------------------------------------------
+color0        CX4C72B0
+color9        CX64B5CD
+color_allset  CX4C72B0 CXDD8452 CX55A868 CXC44E52 CX8172B2 CX937860 CXDA8BC3 CX8C8C8C CXCCB974 CX64B5CD
+

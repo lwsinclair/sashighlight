@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_group_format",
+  "source_file": "sashighlight/02_formats/group.sas",
+  "source_blob_sha": "2db2f2c2639e34252a64adf3a6e29e151e30ef2f",
+  "source_commit": "8adb40f0c90bcfa900396ba9197a9da1a1de0d32",
+  "tier": "real_data",
+  "notes": "Their treatment-group VALUE clause wrapped in PROC FORMAT, applied to a 3-row TRTAN dataset via PROC PRINT FORMAT= and PROC FREQ. Substitution: PROC FORMAT wrapper around the shipped fragment."
+}
